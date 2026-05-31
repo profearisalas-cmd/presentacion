@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Calidad: Ecuaciones en mi Barrio</title>
+    <!-- Google Fonts: Outfit (headings) and Inter (body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Glowing Background Blob Animation -->
+    <div class="glow-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-accent"><i class="fa-solid fa-graduation-cap"></i> AVA</span> Ecuaciones en mi Barrio
+        </div>
+        <nav class="nav-links">
+            <button class="nav-item active" onclick="goToSlide(0)">Portada</button>
+            <button class="nav-item" onclick="goToSlide(1)">Objetivos</button>
+            <button class="nav-item" onclick="goToSlide(2)">Instrumentos</button>
+            <button class="nav-item" onclick="goToSlide(3)">Hoja de Ruta</button>
+            <button class="nav-item" onclick="goToSlide(4)">Reflexión</button>
+            <button class="nav-item" onclick="goToSlide(5)">Cierre</button>
+        </nav>
+    </header>
+
+    <!-- Slide Container -->
+    <main class="slide-container">
+
+        <!-- SLIDE 1: PORTADA ANIMADA -->
+        <section class="slide active" id="slide-0">
+            <div class="cover-layout">
+                <div class="cover-badge"><i class="fa-solid fa-star-of-life"></i> Sustentación Final · Maestría en Educación Mediada por las TIC</div>
+                <h1 class="main-title">
+                    <span class="gradient-text">Sistema de Mejora Continua</span><br>
+                    AVA "Ecuaciones en mi Barrio"
+                </h1>
+                <p class="cover-subtitle">
+                    Diseño Instruccional y Desarrollo de Ambiente Virtual de Aprendizaje (AVA) Gamificado para el fortalecimiento del pensamiento algebraico en Cartagena de Indias.
+                </p>
+
+                <!-- Institución y tutor -->
+                <div class="institution-row">
+                    <div class="institution-badge">
+                        <i class="fa-solid fa-university"></i>
+                        <span>Universidad Tecnológica de Bolívar</span>
+                    </div>
+                    <div class="institution-badge tutor-badge">
+                        <i class="fa-solid fa-chalkboard-teacher"></i>
+                        <span>Tutor: Ing. Sergio Arturo Medina Castillo</span>
+                    </div>
+                    <div class="institution-badge lms-badge">
+                        <i class="fa-solid fa-link"></i>
+                        <a href="https://maestria.moodlecloud.com/course/view.php?id=13" target="_blank">Ver en Moodle</a>
+                    </div>
+                </div>
+
+                <div class="authors-section">
+                    <div class="author-tag"><i class="fa-solid fa-user-pen"></i> William Cogollo Rocha</div>
+                    <div class="author-tag"><i class="fa-solid fa-user-pen"></i> Diana García Yacamán</div>
+                    <div class="author-tag"><i class="fa-solid fa-user-pen"></i> Aristarco Salas Fonseca</div>
+                </div>
+                <div class="cover-year-badge">Cartagena de Indias · 2026</div>
+                <div class="start-action">
+                    <button class="btn-premium" onclick="goToSlide(1)">
+                        Iniciar Recorrido <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: OBJETIVOS DE CALIDAD E INDICADORES -->
+        <section class="slide" id="slide-1">
+            <div class="slide-header">
+                <h2 class="slide-title"><i class="fa-solid fa-bullseye icon-gradient"></i> Objetivos de Calidad e Indicadores</h2>
+                <p class="slide-subtitle">Tres objetivos medibles con indicadores cuantitativos y cualitativos, alineados a la narrativa del AVA.</p>
+            </div>
+            
+            <div class="goals-grid">
+                <!-- Tortuga Card -->
+                <div class="goal-card" id="card-tortuga">
+                    <div class="goal-icon-wrapper tortuga-glow">
+                        <span class="animal-icon">🐢</span>
+                        <span class="level-badge">Nivel Tortuga</span>
+                    </div>
+                    <h3>Obj. 1: Participación y Retención</h3>
+                    <p class="goal-short">≥ 85% de los estudiantes completan los 4 módulos.</p>
+                    <div class="goal-detail">
+                        <div class="detail-divider"></div>
+                        <div class="indicators-box">
+                            <div class="ind-section">
+                                <span class="ind-tag ind-quant"><i class="fa-solid fa-chart-bar"></i> Cuantitativos</span>
+                                <ul class="detail-bullets">
+                                    <li><i class="fa-solid fa-circle-check"></i> Tasa de finalización de actividades por módulo</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Frecuencia de accesos semanales al LMS</li>
+                                </ul>
+                            </div>
+                            <div class="ind-section">
+                                <span class="ind-tag ind-qual"><i class="fa-solid fa-comment"></i> Cualitativos</span>
+                                <ul class="detail-bullets">
+                                    <li><i class="fa-solid fa-circle-check"></i> Percepción de utilidad de la narrativa de Lucho</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Nivel de satisfacción con la UX</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Iguana Card -->
+                <div class="goal-card" id="card-iguana">
+                    <div class="goal-icon-wrapper iguana-glow">
+                        <span class="animal-icon">🦎</span>
+                        <span class="level-badge">Nivel Iguana</span>
+                    </div>
+                    <h3>Obj. 2: Eficacia en el Aprendizaje</h3>
+                    <p class="goal-short">≥ 80% de alumnos alcanzan el nivel "Jaguar" avanzado.</p>
+                    <div class="goal-detail">
+                        <div class="detail-divider"></div>
+                        <div class="indicators-box">
+                            <div class="ind-section">
+                                <span class="ind-tag ind-quant"><i class="fa-solid fa-chart-bar"></i> Cuantitativos</span>
+                                <ul class="detail-bullets">
+                                    <li><i class="fa-solid fa-circle-check"></i> Promedio de calificaciones en cuestionarios gamificados</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Número de intentos para resolver los simuladores</li>
+                                </ul>
+                            </div>
+                            <div class="ind-section">
+                                <span class="ind-tag ind-qual"><i class="fa-solid fa-comment"></i> Cualitativos</span>
+                                <ul class="detail-bullets">
+                                    <li><i class="fa-solid fa-circle-check"></i> Calidad de la argumentación en foros colaborativos</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Claridad de retroalimentaciones automáticas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jaguar Card -->
+                <div class="goal-card" id="card-jaguar">
+                    <div class="goal-icon-wrapper jaguar-glow">
+                        <span class="animal-icon">🐆</span>
+                        <span class="level-badge">Nivel Jaguar</span>
+                    </div>
+                    <h3>Obj. 3: Inclusión y Accesibilidad</h3>
+                    <p class="goal-short">100% de recursos multimedia con estándares DUA y Quality Matters.</p>
+                    <div class="goal-detail">
+                        <div class="detail-divider"></div>
+                        <div class="indicators-box">
+                            <div class="ind-section">
+                                <span class="ind-tag ind-quant"><i class="fa-solid fa-chart-bar"></i> Cuantitativos</span>
+                                <ul class="detail-bullets">
+                                    <li><i class="fa-solid fa-circle-check"></i> N.° de recursos con soporte auditivo/subtítulos</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Índice de errores WAVE en auditoría periódica</li>
+                                </ul>
+                            </div>
+                            <div class="ind-section">
+                                <span class="ind-tag ind-qual"><i class="fa-solid fa-comment"></i> Cualitativos</span>
+                                <ul class="detail-bullets">
+                                    <li><i class="fa-solid fa-circle-check"></i> Facilidad de uso del botón de locución de voz</li>
+                                    <li><i class="fa-solid fa-circle-check"></i> Adaptabilidad del entorno a distintos ritmos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: INSTRUMENTOS DE RECOPILACIÓN (antes: Laboratorio de Datos) -->
+        <section class="slide" id="slide-2">
+            <div class="slide-header">
+                <h2 class="slide-title"><i class="fa-solid fa-flask icon-gradient"></i> Instrumentos de Recopilación</h2>
+                <p class="slide-subtitle">Tres instrumentos aplicados mensualmente. Selecciona cada uno para ver detalles y responsables.</p>
+            </div>
+
+            <div class="tablet-layout">
+                <!-- Tablet Mockup in CSS -->
+                <div class="xiaomi-tablet-wrapper">
+                    <div class="xiaomi-tablet">
+                        <!-- Camera Notch -->
+                        <div class="tablet-camera"></div>
+                        <!-- Screen Content -->
+                        <div class="tablet-screen">
+                            <!-- Inner Status Bar -->
+                            <div class="tablet-status-bar">
+                                <span class="time">maestria.moodlecloud.com</span>
+                                <span class="brand">Xiaomi Pad 7</span>
+                                <span class="icons"><i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-three-quarters"></i></span>
+                            </div>
+                            
+                            <!-- Main Screen Application Area -->
+                            <div class="tablet-content">
+                                <!-- Instrument Screen 1: Encuestas -->
+                                <div class="instrument-screen active" id="screen-encuestas">
+                                    <div class="inst-header">
+                                        <span class="inst-badge badge-blue"><i class="fa-solid fa-clipboard-question"></i> Instrumento 1 · Pedagógico</span>
+                                        <h3>Encuesta de Experiencia de Usuario</h3>
+                                    </div>
+                                    <div class="inst-body">
+                                        <p class="inst-description">
+                                            Google Forms con 7 preguntas (escala Likert + abiertas) integrado al final del Módulo 4. Responsable: <strong>Diana García</strong>.
+                                        </p>
+                                        <div class="data-graph-box">
+                                            <div class="metric-row">
+                                                <span class="metric-name">Motivación e Identidad (Narrativa de Lucho)</span>
+                                                <div class="progress-bar-container"><div class="progress-fill" style="width: 92%;"></div></div>
+                                                <span class="metric-val">92%</span>
+                                            </div>
+                                            <div class="metric-row">
+                                                <span class="metric-name">Usabilidad (Navegación en Moodle)</span>
+                                                <div class="progress-bar-container"><div class="progress-fill" style="width: 88%;"></div></div>
+                                                <span class="metric-val">88%</span>
+                                            </div>
+                                            <div class="metric-row">
+                                                <span class="metric-name">Eficacia del DUA (Voces y Videos)</span>
+                                                <div class="progress-bar-container"><div class="progress-fill" style="width: 95%;"></div></div>
+                                                <span class="metric-val">95%</span>
+                                            </div>
+                                            <div class="metric-row">
+                                                <span class="metric-name">Aprendizaje Significativo (Transferencia al barrio)</span>
+                                                <div class="progress-bar-container"><div class="progress-fill" style="width: 89%;"></div></div>
+                                                <span class="metric-val">89%</span>
+                                            </div>
+                                        </div>
+                                        <div class="inst-conclusion">
+                                            <i class="fa-solid fa-circle-exclamation"></i> <strong>Resultado Clave:</strong> El uso de audio con acento local redujo significativamente la barrera de comprensión lectora.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Instrument Screen 2: Moodle Analytics -->
+                                <div class="instrument-screen" id="screen-moodle">
+                                    <div class="inst-header">
+                                        <span class="inst-badge badge-green"><i class="fa-solid fa-graduation-cap"></i> Instrumento 2 · Datos</span>
+                                        <h3>Reporte de Analítica de Moodle (LMS)</h3>
+                                    </div>
+                                    <div class="inst-body">
+                                        <p class="inst-description">
+                                            Instrumento técnico mensual para extraer datos de finalización, tiempos de racha e intentos. Responsable: <strong>William Cogollo</strong>.
+                                        </p>
+                                        <div class="data-dashboard">
+                                            <div class="db-card">
+                                                <span class="db-num">4</span>
+                                                <span class="db-txt">Módulos Activos</span>
+                                            </div>
+                                            <div class="db-card">
+                                                <span class="db-num">85%</span>
+                                                <span class="db-txt">Meta Retención</span>
+                                            </div>
+                                            <div class="db-card">
+                                                <span class="db-num">Offline</span>
+                                                <span class="db-txt">Caché PWA</span>
+                                            </div>
+                                        </div>
+                                        <ul class="db-bullets">
+                                            <li><i class="fa-solid fa-check"></i> Tasa de finalización de actividades por módulo</li>
+                                            <li><i class="fa-solid fa-check"></i> Registro automático de rachas (ingresos consecutivos)</li>
+                                            <li><i class="fa-solid fa-check"></i> N.° de intentos en simuladores de balanza y transacciones</li>
+                                            <li><i class="fa-solid fa-check"></i> Frecuencia de accesos semanales al LMS</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!-- Instrument Screen 3: WAVE Audit -->
+                                <div class="instrument-screen" id="screen-wave">
+                                    <div class="inst-header">
+                                        <span class="inst-badge badge-orange"><i class="fa-solid fa-universal-access"></i> Instrumento 3 · Técnico</span>
+                                        <h3>Matriz de Auditoría WAVE (Accesibilidad)</h3>
+                                    </div>
+                                    <div class="inst-body">
+                                        <p class="inst-description">
+                                            Evaluación técnica periódica de contrastes, etiquetas de imagen y navegación por teclado. Responsable: <strong>Aristarco Salas</strong>.
+                                        </p>
+                                        <div class="data-accessibility">
+                                            <div class="acc-metric">
+                                                <div class="acc-ring green-ring"><span>100%</span></div>
+                                                <span class="acc-lbl">Contraste de Color</span>
+                                            </div>
+                                            <div class="acc-metric">
+                                                <div class="acc-ring green-ring"><span>0</span></div>
+                                                <span class="acc-lbl">Errores Críticos</span>
+                                            </div>
+                                            <div class="acc-metric">
+                                                <div class="acc-ring green-ring"><span>Aria</span></div>
+                                                <span class="acc-lbl">Soporte Lectores</span>
+                                            </div>
+                                            <div class="acc-metric">
+                                                <div class="acc-ring green-ring"><span>QM</span></div>
+                                                <span class="acc-lbl">Quality Matters</span>
+                                            </div>
+                                        </div>
+                                        <div class="inst-conclusion">
+                                            <i class="fa-solid fa-shield-halved"></i> <strong>Inclusión Garantizada:</strong> Botones aumentados, audios descriptivos y marcado HTML5 semántico con estándares DUA y Quality Matters.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Sidebar for tablet screens -->
+                <div class="tablet-controls">
+                    <h3>Selecciona un Instrumento:</h3>
+                    <button class="control-btn active" onclick="switchTabletScreen('encuestas', this)">
+                        <div class="control-btn-icon"><i class="fa-solid fa-clipboard-question"></i></div>
+                        <div class="control-btn-info">
+                            <strong>Encuesta UX</strong>
+                            <span>Diana García · Pedagógico</span>
+                        </div>
+                    </button>
+                    <button class="control-btn" onclick="switchTabletScreen('moodle', this)">
+                        <div class="control-btn-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="control-btn-info">
+                            <strong>Analítica Moodle</strong>
+                            <span>William Cogollo · Datos</span>
+                        </div>
+                    </button>
+                    <button class="control-btn" onclick="switchTabletScreen('wave', this)">
+                        <div class="control-btn-icon"><i class="fa-solid fa-universal-access"></i></div>
+                        <div class="control-btn-info">
+                            <strong>WAVE Audit</strong>
+                            <span>Aristarco Salas · Técnico</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: HOJA DE RUTA (PLAN DE AJUSTES) -->
+        <section class="slide" id="slide-3">
+            <div class="slide-header">
+                <h2 class="slide-title"><i class="fa-solid fa-route icon-gradient"></i> Plan de Acciones y Ajustes</h2>
+                <p class="slide-subtitle">Hoja de ruta con acciones de mejora continua, recursos, responsables y plazos definidos.</p>
+            </div>
+
+            <!-- Path Timeline Layout -->
+            <div class="roadmap-container">
+                <!-- SVG path connecting points -->
+                <svg class="roadmap-svg-line" viewBox="0 0 1000 120" preserveAspectRatio="none">
+                    <path d="M 50,60 Q 150,20 250,60 T 450,60 T 650,60 T 850,60 T 950,60" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="6"/>
+                    <path d="M 50,60 Q 150,20 250,60 T 450,60 T 650,60 T 850,60 T 950,60" fill="none" class="roadmap-active-stroke" stroke="url(#gradient-stroke)" stroke-width="6" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+                    <defs>
+                        <linearGradient id="gradient-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#00A896" />
+                            <stop offset="50%" stop-color="#F0A500" />
+                            <stop offset="100%" stop-color="#FF5722" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+
+                <div class="roadmap-stops">
+                    <!-- Parada 1 -->
+                    <div class="roadmap-stop active" onclick="activateRoadmapStop(1, this)" style="left: 5%;">
+                        <div class="stop-dot">1</div>
+                        <span class="stop-label">Diagnóstico</span>
+                    </div>
+                    <!-- Parada 2 -->
+                    <div class="roadmap-stop" onclick="activateRoadmapStop(2, this)" style="left: 27%;">
+                        <div class="stop-dot">2</div>
+                        <span class="stop-label">Sprint 1</span>
+                    </div>
+                    <!-- Parada 3 -->
+                    <div class="roadmap-stop" onclick="activateRoadmapStop(3, this)" style="left: 50%;">
+                        <div class="stop-dot">3</div>
+                        <span class="stop-label">Sprint 2</span>
+                    </div>
+                    <!-- Parada 4 -->
+                    <div class="roadmap-stop" onclick="activateRoadmapStop(4, this)" style="left: 73%;">
+                        <div class="stop-dot">4</div>
+                        <span class="stop-label">Sprint 3</span>
+                    </div>
+                    <!-- Parada 5 -->
+                    <div class="roadmap-stop" onclick="activateRoadmapStop(5, this)" style="left: 95%;">
+                        <div class="stop-dot">5</div>
+                        <span class="stop-label">Despliegue</span>
+                    </div>
+                </div>
+
+                <!-- Stop Details Panel -->
+                <div class="stop-detail-panel glass-card">
+                    <!-- Detail 1 -->
+                    <div class="stop-detail-content active" id="detail-stop-1">
+                        <div class="detail-header-row">
+                            <span class="phase-badge badge-orange"><i class="fa-solid fa-magnifying-glass"></i> Diagnóstico de Contexto</span>
+                            <h3>El punto de partida: Lucho en El Pozón</h3>
+                        </div>
+                        <p class="phase-desc">
+                            Identificación de necesidades educativas reales mediante la historia de usuario ágil. Luis David, estudiante de 12 años, ayuda en el negocio informal de empanadas de su madre manejando dinero físico empíricamente, pero se frustra en el colegio ante el álgebra tradicional descontextualizada.
+                        </p>
+                        <div class="phase-actions">
+                            <strong>Acciones de mejora implementadas:</strong>
+                            <ul>
+                                <li>Establecer el modelo ABP usando la narrativa del negocio familiar de Lucho.</li>
+                                <li>Identificar deficiencias lectoras que impiden comprender enunciados matemáticos abstractos.</li>
+                            </ul>
+                        </div>
+                        <div class="action-table-mini">
+                            <div class="atm-row header-row"><span>Recurso</span><span>Responsable</span><span>Plazo</span></div>
+                            <div class="atm-row"><span>Google Forms</span><span>Diana G.</span><span>Inicial</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Detail 2 -->
+                    <div class="stop-detail-content" id="detail-stop-2">
+                        <div class="detail-header-row">
+                            <span class="phase-badge badge-blue"><i class="fa-solid fa-compass-drafting"></i> Sprint 1: Diseño UI/UX</span>
+                            <h3>Guiones Instruccionales e Interfaz Figma</h3>
+                        </div>
+                        <p class="phase-desc">
+                            Conceptualización del simulador interactivo. Diseño de wireframes responsivos Mobile-First y grabación de paquetes de voz local para mitigar barreras cognitivas de lectura.
+                        </p>
+                        <div class="phase-actions">
+                            <strong>Acciones de mejora implementadas:</strong>
+                            <ul>
+                                <li>Revisión instruccional con el docente de matemáticas de la IENE para validar pedagógicamente los retos.</li>
+                                <li>Compresión optimizada de recursos de audio locales para bajo consumo de datos móviles.</li>
+                            </ul>
+                        </div>
+                        <div class="action-table-mini">
+                            <div class="atm-row header-row"><span>Recurso</span><span>Responsable</span><span>Plazo</span></div>
+                            <div class="atm-row"><span>Genially / Canva</span><span>William C.</span><span>2 semanas</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Detail 3 -->
+                    <div class="stop-detail-content" id="detail-stop-3">
+                        <div class="detail-header-row">
+                            <span class="phase-badge badge-purple"><i class="fa-solid fa-code"></i> Sprint 2: Programación</span>
+                            <h3>Desarrollo Front-end y Lógica Interactiva</h3>
+                        </div>
+                        <p class="phase-desc">
+                            Programación de interfaces mediante HTML5 semántico, CSS responsivo y Vanilla JavaScript. Implementación de audios DUA con Web Speech API y economía de fichas con "Pesos Virtuales".
+                        </p>
+                        <div class="phase-actions">
+                            <strong>Acciones de mejora implementadas:</strong>
+                            <ul>
+                                <li>Implementación de audios explicativos (DUA) con Web Speech API. — <em>Aristarco S. · 3 semanas</em></li>
+                                <li>Pop-ups de retroalimentación inmediata donde la mamá de Lucho brinda pistas formativas sin penalizar.</li>
+                            </ul>
+                        </div>
+                        <div class="action-table-mini">
+                            <div class="atm-row header-row"><span>Recurso</span><span>Responsable</span><span>Plazo</span></div>
+                            <div class="atm-row"><span>Web Speech API</span><span>Aristarco S.</span><span>3 semanas</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Detail 4 -->
+                    <div class="stop-detail-content" id="detail-stop-4">
+                        <div class="detail-header-row">
+                            <span class="phase-badge badge-green"><i class="fa-solid fa-vial-circle-check"></i> Sprint 3: Pruebas y Ajustes</span>
+                            <h3>Pilotaje en Aula · I.E. Nuestro Esfuerzo</h3>
+                        </div>
+                        <p class="phase-desc">
+                            Sesiones de grupo focal y pruebas de usabilidad con 3 estudiantes del grado 6° y el docente. Creación de "Píldoras de Refuerzo" en Microlearning para los módulos con mayor tasa de error.
+                        </p>
+                        <div class="phase-actions">
+                            <strong>Acciones de mejora implementadas:</strong>
+                            <ul>
+                                <li>Rediseño de desafíos con alta tasa de error. — <em>William C. · 2 semanas</em></li>
+                                <li>Creación de "Píldoras de Refuerzo" (Microlearning). — <em>Diana G. · Mensual</em></li>
+                            </ul>
+                        </div>
+                        <div class="action-table-mini">
+                            <div class="atm-row header-row"><span>Recurso</span><span>Responsable</span><span>Plazo</span></div>
+                            <div class="atm-row"><span>Smartphone / Video</span><span>Diana G.</span><span>Mensual</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Detail 5 -->
+                    <div class="stop-detail-content" id="detail-stop-5">
+                        <div class="detail-header-row">
+                            <span class="phase-badge badge-teal"><i class="fa-solid fa-cloud-arrow-up"></i> Despliegue de Calidad</span>
+                            <h3>Alojamiento PWA y Empaquetamiento Netlify</h3>
+                        </div>
+                        <p class="phase-desc">
+                            Despliegue de la versión final estable a través de Netlify, con empaquetado compatible con LMS Moodle y características de Progressive Web App (PWA) para uso parcial offline en El Pozón.
+                        </p>
+                        <div class="phase-actions">
+                            <strong>Acciones de mejora implementadas:</strong>
+                            <ul>
+                                <li>Habilitación de Service Workers para almacenamiento offline de recursos multimedia críticos.</li>
+                                <li>Reducción de dependencia de conectividad constante con caché inteligente de audios e imágenes.</li>
+                            </ul>
+                        </div>
+                        <div class="action-table-mini">
+                            <div class="atm-row header-row"><span>Recurso</span><span>Responsable</span><span>Plazo</span></div>
+                            <div class="atm-row"><span>Netlify + PWA</span><span>Aristarco S.</span><span>Final</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: MURO DE REFLEXIÓN -->
+        <section class="slide" id="slide-4">
+            <div class="slide-header">
+                <h2 class="slide-title"><i class="fa-solid fa-comments icon-gradient"></i> Reflexión Crítica</h2>
+                <p class="slide-subtitle">Los autores analizan los 4 grandes desafíos pedagógicos y curriculares abordados en el AVA.</p>
+            </div>
+
+            <div class="reflection-layout">
+                <div class="reflection-avatars">
+                    <!-- Avatar William -->
+                    <div class="author-card active" onclick="activateReflection(0, this)">
+                        <div class="avatar-img-box w-glow">
+                            <span class="avatar-placeholder">WC</span>
+                        </div>
+                        <div class="author-info">
+                            <strong>William Cogollo</strong>
+                            <span>Datos e Investigación</span>
+                        </div>
+                    </div>
+                    <!-- Avatar Diana -->
+                    <div class="author-card" onclick="activateReflection(1, this)">
+                        <div class="avatar-img-box d-glow">
+                            <span class="avatar-placeholder">DG</span>
+                        </div>
+                        <div class="author-info">
+                            <strong>Diana García</strong>
+                            <span>Pedagógico & DUA</span>
+                        </div>
+                    </div>
+                    <!-- Avatar Aristarco -->
+                    <div class="author-card" onclick="activateReflection(2, this)">
+                        <div class="avatar-img-box a-glow">
+                            <span class="avatar-placeholder">AS</span>
+                        </div>
+                        <div class="author-info">
+                            <strong>Aristarco Salas</strong>
+                            <span>Técnico & Desarrollo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="speech-bubbles-container">
+                    <!-- Speech bubbles associated with William -->
+                    <div class="speech-bubble-group active" id="bubble-william">
+                        <div class="speech-bubble">
+                            <div class="bubble-tag">Desafío 1: Diseño Instruccional</div>
+                            <p>"El reto de equilibrar el juego con el rigor matemático. Pasar de la 'educación bancaria' a un entorno donde Lucho aprende mientras soluciona problemas del barrio requiere una planeación minuciosa de los guiones instruccionales."</p>
+                        </div>
+                        <div class="speech-bubble accent-bubble">
+                            <div class="bubble-tag">Desafío 4: Transferencia Curricular</div>
+                            <p>"Lograr que la competencia matemática se transfiera del simulador a la tienda de la esquina es el mayor éxito curricular que hemos buscado con este AVA. El puente entre la vida real y el álgebra formal es nuestra misión."</p>
+                        </div>
+                    </div>
+
+                    <!-- Speech bubbles associated with Diana -->
+                    <div class="speech-bubble-group" id="bubble-diana">
+                        <div class="speech-bubble">
+                            <div class="bubble-tag">Desafío 2: Evaluación Formativa</div>
+                            <p>"El desafío fue configurar Moodle para que la evaluación sea formativa y motivadora. Transformar el 'fracaso' en un 'intento extra para ganar la racha' requiere un rediseño profundo de la lógica evaluativa tradicional."</p>
+                        </div>
+                        <div class="speech-bubble accent-bubble">
+                            <div class="bubble-tag">Inclusión y Accesibilidad DUA</div>
+                            <p>"Garantizar la inclusión en aulas heterogéneas implica que ningún estudiante se quede atrás por dificultades de lectura. El asistente por voz con acento local y la encuesta 'Tu voz cuenta' son fundamentales para democratizar el aprendizaje."</p>
+                        </div>
+                    </div>
+
+                    <!-- Speech bubbles associated with Aristarco -->
+                    <div class="speech-bubble-group" id="bubble-aristarco">
+                        <div class="speech-bubble">
+                            <div class="bubble-tag">Desafío 3: Integración Tecnológica</div>
+                            <p>"En El Pozón, la tecnología solo es efectiva si es liviana y capaz de funcionar con datos móviles limitados o en modo offline parcial. El uso de la herramienta WAVE fue determinante para identificar barreras invisibles en la interfaz."</p>
+                        </div>
+                        <div class="speech-bubble accent-bubble">
+                            <div class="bubble-tag">Gestión del Hosting y Portabilidad</div>
+                            <p>"El ajuste técnico basado en estándares internacionales Quality Matters y no solo en percepciones estéticas nos permitió alcanzar 0 errores críticos en la auditoría WAVE y un 100% de contraste de color accesible."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 6: CONCLUSIONES Y BIBLIOGRAFÍA -->
+        <section class="slide" id="slide-5">
+            <div class="slide-header">
+                <h2 class="slide-title"><i class="fa-solid fa-award icon-gradient"></i> Conclusiones y Referencias</h2>
+                <p class="slide-subtitle">Impacto social del AVA y fuentes bibliográficas de calidad académica que sustentan el proyecto.</p>
+            </div>
+
+            <div class="conclusion-split">
+                <!-- Social Impact Area -->
+                <div class="conclusion-social-card glass-card">
+                    <div class="impact-icon"><i class="fa-solid fa-people-roof"></i></div>
+                    <h3>Impacto Social & Educativo</h3>
+                    <blockquote class="conclusion-quote">
+                        "La brecha en el aprendizaje de las matemáticas no proviene de deficiencias cognitivas intrínsecas de los estudiantes, sino de la falta de pertinencia y contextualización del currículo educativo tradicional. El AVA 'Ecuaciones en mi Barrio' demuestra que el diseño instruccional enfocado en el usuario y la gamificación contextualizada dignifican la cotidianidad de los jóvenes de El Pozón, transformando la ansiedad matemática en motivación para la vida real."
+                    </blockquote>
+                    <div class="impact-badge-container">
+                        <span class="badge"><i class="fa-solid fa-chart-line"></i> ≥ 85% Retención</span>
+                        <span class="badge"><i class="fa-solid fa-trophy"></i> 80% Nivel Jaguar</span>
+                        <span class="badge"><i class="fa-solid fa-universal-access"></i> 100% DUA</span>
+                        <span class="badge"><i class="fa-solid fa-mobile-screen-button"></i> PWA Offline</span>
+                    </div>
+                </div>
+
+                <!-- Bibliography Area -->
+                <div class="bibliography-card glass-card">
+                    <h3>Referencias Bibliográficas</h3>
+                    <div class="bib-list">
+                        <div class="bib-item">
+                            <span class="bib-icon"><i class="fa-solid fa-book"></i></span>
+                            <div class="bib-text">
+                                <strong>Alejo & Aparicio (2021).</strong> <em>La planificación de estrategias de enseñanza en un entorno virtual.</em> Revista UISRAEL, 8(1). doi:10.35290/rcui.v8n1.2021.341
+                            </div>
+                        </div>
+                        <div class="bib-item">
+                            <span class="bib-icon"><i class="fa-solid fa-book"></i></span>
+                            <div class="bib-text">
+                                <strong>Balza et al. (2022).</strong> <em>Innovación en procesos académicos: de las plataformas virtuales a la vigilancia tecnológica.</em> Ediciones Unimagdalena.
+                            </div>
+                        </div>
+                        <div class="bib-item">
+                            <span class="bib-icon"><i class="fa-solid fa-book"></i></span>
+                            <div class="bib-text">
+                                <strong>Murcia, M. (2020).</strong> <em>Diseño instruccional para profes: Guía para la innovación educativa con TIC.</em> Ediciones USTA.
+                            </div>
+                        </div>
+                        <div class="bib-item">
+                            <span class="bib-icon"><i class="fa-solid fa-book"></i></span>
+                            <div class="bib-text">
+                                <strong>Olarte, Y. (2023).</strong> <em>Empoderar la pedagogía emergente para entornos virtuales.</em> Revista EDUCARE-UPEL-IPB, 27(1).
+                            </div>
+                        </div>
+                        <div class="bib-item">
+                            <span class="bib-icon"><i class="fa-solid fa-book"></i></span>
+                            <div class="bib-text">
+                                <strong>Tabarez, R. (2023).</strong> <em>Rúbrica de valoración para el estándar QM (Quality Matters).</em> Edutekalab.
+                            </div>
+                        </div>
+                        <div class="bib-item">
+                            <span class="bib-icon"><i class="fa-solid fa-book"></i></span>
+                            <div class="bib-text">
+                                <strong>Vargas-Murillo (2021).</strong> <em>Diseño y gestión de entornos virtuales de aprendizaje.</em> Cuadernos Hospital de Clínicas, 62(1).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Navigation Buttons Footer -->
+    <footer class="slide-footer">
+        <button class="footer-btn btn-prev disabled" id="btn-prev-slide" onclick="changeSlide(-1)">
+            <i class="fa-solid fa-angle-left"></i> Anterior
+        </button>
+        <div class="slide-indicator">
+            <span class="indicator-dot active" onclick="goToSlide(0)"></span>
+            <span class="indicator-dot" onclick="goToSlide(1)"></span>
+            <span class="indicator-dot" onclick="goToSlide(2)"></span>
+            <span class="indicator-dot" onclick="goToSlide(3)"></span>
+            <span class="indicator-dot" onclick="goToSlide(4)"></span>
+            <span class="indicator-dot" onclick="goToSlide(5)"></span>
+        </div>
+        <button class="footer-btn btn-next" id="btn-next-slide" onclick="changeSlide(1)">
+            Siguiente <i class="fa-solid fa-angle-right"></i>
+        </button>
+    </footer>
+
+    <!-- Interactive JS logic -->
+    <script src="script.js"></script>
+</body>
+</html>
